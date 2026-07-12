@@ -1,6 +1,9 @@
 body {
-    font-family: 'Yuyu', sans-serif;
+    font-family: "Yuyu", sans-serif;
+    font-weight: 400;
+    font-style: normal;
 }
+
 .top-brown-bar {
     height: 100px; 
     background-color: #D4A373; 
